@@ -12,6 +12,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="simge.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preload" as="image" href="hikaye/gunduz.webp">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap">
 <style>
 :root{color-scheme:light;--kagit:#fffaf0;--ink:#2c3b2f;--sol:#5c6b57;--cizgi:#d9d3bd;--mavi:#2467a6;--cini:#cdb27a;--altin:#c9a662;--bas:Marcellus,"Palatino Linotype",Georgia,serif;--gol:0 8px 26px rgba(40,50,30,.28);--el:14px}
@@ -82,6 +83,7 @@ h1{font-size:calc(clamp(46px,5.6vw,90px)*var(--kc,1));overflow-wrap:anywhere}h1.
 .adX{position:absolute;top:12px;inset-inline-end:12px;width:44px;height:44px;border:0;border-radius:50%;background:none;font-size:28px;line-height:1}.adX:hover{background:#efe8d3}
 @media(max-width:900px),(max-aspect-ratio:1/1){h1{font-size:calc(clamp(46px,13vw,84px)*var(--kc,1))}}
 .uzunbas h1{font-size:clamp(40px,4.7vw,76px)}
+.hikayede .yap{animation-play-state:paused}
 /*yatay*/
 #hata{z-index:6;top:58%}
 @media(max-width:420px){#ust #dil{width:128px;padding-left:12px}#ust>button{white-space:nowrap;padding:0 11px;font-size:15px}}
@@ -90,6 +92,7 @@ h1{font-size:calc(clamp(46px,5.6vw,90px)*var(--kc,1));overflow-wrap:anywhere}h1.
 </style>
 </head>
 <body>
+<script src="js/hikaye.js"></script>
 <canvas id="tuval"></canvas>
 <section id="acilis"><img src="acilis.jpg" alt=""><span class="yap" style="--x:-12%;--s:15s;--g:-2s"></span><span class="yap" style="--x:4%;--s:19s;--g:-9s"></span><span class="yap" style="--x:16%;--s:14s;--g:-6s"></span><span class="yap" style="--x:30%;--s:21s;--g:-15s"></span><span class="yap" style="--x:44%;--s:17s;--g:-1s"></span><span class="yap" style="--x:58%;--s:20s;--g:-11s"></span><span class="yap" style="--x:72%;--s:16s;--g:-5s"></span><div id="baslik"><h1 id="ad"></h1><p id="ithaf" hidden></p><svg viewBox="0 0 360 16" aria-hidden="true"><path d="M0 8 150 7.200v1.600zM360 8 210 7.200v1.600z" fill="#f3dfa8"/><path d="m180 1 7 7-7 7-7-7zM161 5l3 3-3 3-3-3zM199 5l3 3-3 3-3-3z" fill="#fff6da"/></svg><p data-y="alt">Yürü, rüzgârı dinle, merak ettiğin çiçeğe dokun.</p><p id="kural"></p><button class="adAc" type="button"></button></div>
 <div id="alt"><div id="yuk" role="progressbar" aria-valuemin="0" aria-valuemax="100"><svg viewBox="0 0 420 44" id="sarmasik" aria-hidden="true"></svg><span data-y="yukle">Bahçe hazırlanıyor</span></div>
